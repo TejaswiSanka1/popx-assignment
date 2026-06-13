@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  background: #f7f8f9;
+  display: flex;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  width: 375px;
+  min-height: 100vh;
+  background: white;
+}
+
+.container {
+  padding: 24px;
+}
+
+.landing {
+  display: flex;
+  align-items: flex-end;
+  min-height: 100vh;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.primary-btn,
+.secondary-btn,
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.primary-btn {
+  background: #6c25ff;
+  color: white;
+}
+
+.secondary-btn {
+  background: #cebafb;
+}
+
+.login-btn {
+  background: gray;
+  color: white;
+}
+
+.profile-card {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.profile-card img {
+  border-radius: 50%;
+}
